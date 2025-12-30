@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  kmv:
+    build: .
+    container_name: kmv-translator
+    ports:
+      - "8001:8001"
+    volumes:
+      - .:/app
+    restart: unless-stopped
+    # Use this command to keep it running if you want to exec into it, or use default CMD
+    # command: python3 server.py

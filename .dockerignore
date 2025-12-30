@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+venv
+.git
+.idea
+.vscode
+*.mp4
+*.mkv
+*.srt
+*.ass
+*.vtt

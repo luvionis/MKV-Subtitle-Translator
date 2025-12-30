@@ -1,0 +1,9 @@
+PyQt6
+gradio
+requests
+torch
+transformers
+huggingface_hub
+psutil
+sentencepiece
+protobuf

@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMV Subtitle Translator Pro</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <div class="glass-container">
+        <header>
+            <h1>KMV <span>Translator</span></h1>
+            <div id="status-badge" class="badge">Checking Dependencies...</div>
+        </header>
+
+        <main>
+            <section class="config-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="source">Source</button>
+                    <button class="tab-btn" data-tab="settings">Settings</button>
+                    <button class="tab-btn" data-tab="logs">Logs</button>
+                </div>
+
+                <div class="tab-content" id="source">
+                    <div class="input-group">
+                        <label>Processing Mode</label>
+                        <select id="mode-select">
+                            <option value="single">Single File</option>
+                            <option value="batch">Batch Folder</option>
+                        </select>
+                    </div>
+                    <div class="input-group" id="path-selection">
+                        <label>Target Path</label>
+                        <input type="text" id="target-path" placeholder="/path/to/media/...">
+                    </div>
+                </div>
+
+                <div class="tab-content hidden" id="settings">
+                    <div class="grid-settings">
+                        <div class="input-group">
+                            <label>Language</label>
+                            <select id="lang-select">
+                                <option value="tur_Latn">Turkish</option>
+                                <option value="eng_Latn">English</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Engine</label>
+                            <select id="engine-select">
+                                <option value="local">Local Model</option>
+                                <option value="llm">Ollama / LLM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="input-group" id="engine-details">
+                        <label>Model / API</label>
+                        <input type="text" id="model-input" placeholder="gemma2 / model-path">
+                    </div>
+                </div>
+
+                <div class="tab-content hidden" id="logs">
+                    <div id="log-window"></div>
+                </div>
+            </section>
+
+            <section class="controls">
+                <div class="progress-container">
+                    <div id="progress-bar" style="width: 0%"></div>
+                </div>
+                <button id="start-btn" class="primary-btn">Start Translation</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
